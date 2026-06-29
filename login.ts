@@ -1,3 +1,16 @@
+/*
+ PROBLEMA ORIGINAL - CODIGO ESPAGUETI
+
+ Este archivo representa una solución inicial donde varias responsabilidades
+ están mezcladas en una sola clase:
+ - Acceso a datos
+ - Validación de usuario
+ - Lógica del negocio
+ - Respuesta del proceso
+
+ Esto genera alto acoplamiento y dificulta mantenimiento y pruebas.
+*/
+
 import mysql from "mysql2";
 
 class Login {
